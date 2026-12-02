@@ -1,1 +1,1 @@
-Dumper-7 for x64 release 
+Dumper-7 x64
